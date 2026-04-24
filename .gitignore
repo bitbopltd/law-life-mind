@@ -1,0 +1,5 @@
+# Assets (large binary files - served via Docker build)
+assets/
+
+# System files
+.DS_Store
